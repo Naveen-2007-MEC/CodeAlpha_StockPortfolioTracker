@@ -1,0 +1,4 @@
+STOCK PORTFOLIO SUMMARY
+AAPL: 50 shares = $9000
+
+Total Investment: $9000
